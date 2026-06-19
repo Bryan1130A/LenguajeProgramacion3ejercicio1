@@ -8,4 +8,12 @@ public interface ProductoRepository extends JpaRepository<Producto, Long> {
 
     List<Producto> findByCategoria(String categoria);
 
+    List<Producto> findByPrecioGreaterThanEqual(Double precio);
+
+    List<Producto> findByNombre(String nombre);
+
+    List<Producto> findByNombreContainingIgnoreCase(String nombre);
+
+    List<Producto> findByPrecioBetween(Double min, Double max);
+
 }

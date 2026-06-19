@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Productos API</h1>
+
+<h2>Crear Producto</h2>
+<input type="text" id="nombre" placeholder="Nombre"><br><br>
+
+<input type="text" id="categoria" placeholder="Categoría"><br><br>
+
+<input type="text" id="descripcion" placeholder="Descripción"><br><br>
+
+<input type="number" id="precio" placeholder="Precio"><br><br>
+
+<input type="number" id="stock" placeholder="Stock"><br><br>
+
+<button onclick="crear()">Crear</button>
+
+<p id="msg-crear"></p>
+
+<hr>
+
+<h2>Buscar Producto por ID</h2>
+
+<input type="number" id="buscar-id" placeholder="ID">
+
+<button onclick="buscarPorId()">Buscar</button>
+
+<pre id="msg-buscar"></pre>
+
+<hr>
+
+<h2>Actualizar Producto</h2>
+
+<input type="number" id="upd-id" placeholder="ID"><br><br>
+
+<input type="text" id="upd-nombre" placeholder="Nombre"><br><br>
+
+<input type="text" id="upd-categoria" placeholder="Categoría"><br><br>
+
+<input type="text" id="upd-descripcion" placeholder="Descripción"><br><br>
+
+<input type="number" id="upd-precio" placeholder="Precio"><br><br>
+
+<input type="number" id="upd-stock" placeholder="Stock"><br><br>
+
+<button onclick="actualizar()">Actualizar</button>
+
+<p id="msg-actualizar"></p>
+
+<hr>
+
+<h2>Eliminar Producto</h2>
+
+<input type="number" id="eliminar-id" placeholder="ID">
+
+<button onclick="eliminar()">Eliminar</button>
+
+<p id="msg-eliminar"></p>
+
+<hr>
+
+<h2>Lista de Productos</h2>
+
+<button onclick="cargarProductos()">Cargar Lista</button>
+
+<pre id="msg-lista"></pre>
+
+<script src="app.js"></script>
+
+</body>
+</html>
